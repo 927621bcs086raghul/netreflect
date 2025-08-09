@@ -6,6 +6,57 @@
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
+/* Header Styles */
+.netrelect-header {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 0 60px;
+  transition: background 0.3s ease;
+}
+
+.netrelect-header.scrolled {
+  background: #000;
+}
+
+.netrelect-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.netrelect-logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #e50914;
+  text-decoration: none;
+}
+
+.netrelect-nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.netrelect-nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.netrelect-nav-link:hover {
+  color: #e50914;
+}
+
+.netrelect-user-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
 
 /* Hero Section */
 .hero-section {
